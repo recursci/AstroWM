@@ -1,4 +1,4 @@
-<img width="1650" height="520" alt="architecture" src="https://github.com/user-attachments/assets/e39fbea7-6207-48ac-83ac-d75928e8da79" /><h1 align="center">
+<h1 align="center">
     Astronomical World Modeling
 </h1>
 
@@ -15,19 +15,15 @@
 
 https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
 
-## 🔥 Research highlights
+## 🔥 Architecture of AstroWM
 
-<p align="center">
-    <em>
-    Figure 1: Architecture of AstroWM. [Center] The recursive update–predict loop updates the latent state from newly arriving observations and forecasts future evolution. [Left] Memory reconfiguration under two timescales. [Right] Dynamics regularization under two self-consistency principles.
-    </em>
-</p>
-
-Sustaining a recursive update–predict loop relies on three key designs:
+AstroWM is built on a recursive update–predict loop. To sustain this loop, we propose three key designs:
 
 - 🔁 **Action conditioning for astronomy.** The loop is conditioned on elapsed time and observing configuration, so the model can be asked about any future time under any observing setup.
 - 🧠 **Memory reconfiguration.** A transient's history keeps growing, so we keep a bounded memory and reconfigure it whenever a new observation arrives. *Short-term buffering* keeps the recent records. *Long-term consolidation* preserves a summary of the past through a surprise-gated writing policy and a time-aware forgetting policy.
 - 🎯 **Dynamics self-consistency.** *Next-hop prediction* aligns the predicted state with the next observation-updated state. *Multi-hop invariance* encourages a direct forecast and a composed forecast, started from the same state, to agree at the same future time.
+
+<img width="1650" height="520" alt="architecture" src="https://github.com/user-attachments/assets/e39fbea7-6207-48ac-83ac-d75928e8da79" />
 
 ## 💯 Benchmark results
 
