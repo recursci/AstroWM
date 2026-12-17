@@ -1,12 +1,5 @@
 # Guidelines for AstroWM
 
-<p align="center">
-    <video src="../cache/examples/architecture.mp4" width="100%" controls autoplay loop muted playsinline></video> <br />
-    <em>
-    Figure 1: Architecture of AstroWM.
-    </em>
-</p>
-
 🌌 This page is the complete workflow of AstroWM: installation, inference and evaluation with the released weights, and training.
 
 ## Contents
