@@ -1,17 +1,17 @@
 <h1 align="center">
-    Astronomical World Modeling
+ 🌌 AstroWM —— Astronomical World Modeling
 </h1>
 
-- Paper title: AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
-- Members: Jingyi Liu, [Ge-Peng Ji](https://scholar.google.com/citations?user=oaxKYKUAAAAJ&hl=en), Yulian Wu, Chong-Chong He, Salman Khan, Fahad Shahbaz Khan, Rao Muhammad Anwer
+- 📝 **AstroWM: Recursive World Modeling for Astronomical Transient Forecasting**
+- 👥 Members: Jingyi Liu, [Ge-Peng Ji](https://scholar.google.com/citations?user=oaxKYKUAAAAJ&hl=en), [Yulian Wu](https://scholar.google.com/citations?user=10E7OtIAAAAJ&hl=en), [Chong-Chong He](https://scholar.google.com/citations?user=I1f-p1gAAAAJ&hl=en), [Salman Khan](https://scholar.google.com/citations?hl=en&user=M59O9lkAAAAJ), [Fahad Shahbaz Khan](https://scholar.google.com/citations?user=zvaeYnUAAAAJ&hl=en), [Rao Muhammad Anwer](https://scholar.google.com/citations?hl=en&user=_KlvMVoAAAAJ)
 - 📄 Paper link: https://arxiv.org/abs/2612.24370
 - 🌐 Project page: https://www.recursci.com/astrowm
 
-## Updates
+## 📢 Updates
 
-- *[Dec/2026]* We release the code, the data splits and the checkpoints of the paper.
+- *[Dec/2026]* 🎉 We release the code, the data splits and the checkpoints of the paper.
 
-## Watch our video -- pressing the fast-forward on the universe
+## 🎬 Watch our video -- pressing the fast-forward on the universe
 
 https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
 
