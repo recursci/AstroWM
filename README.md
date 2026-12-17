@@ -1,17 +1,14 @@
 <h1 align="center">
-    AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
+    Astronomical World Modeling
 </h1>
 
-<p align="center">
-    📄 <a href="https://arxiv.org/abs/2612.24370"><b>Paper</b></a> |
-    🌐 <a href="https://www.recursci.com/astrowm/"><b>Project Page</b></a>
-</p>
-<p align="center">
-    <video src="./cache/examples/teaser_figure.mp4" width="100%" controls autoplay loop muted playsinline></video> <br />
-    <a href="./cache/examples/teaser_figure.mp4"></a><br />
-</p>
+- Paper title: AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
+- 📄 Paper link: https://arxiv.org/abs/2612.24370
+- 🌐 Project page: https://www.recursci.com/astrowm
 
 ----
+
+## Watch our video
 
 https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
 
