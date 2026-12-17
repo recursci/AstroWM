@@ -2,13 +2,10 @@
     AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
 </h1>
 
-<div align="center">
-    <p align="center">
-        📄 <b>Paper</b> (🔗 <a href="https://arxiv.org/abs/2612.24370">PDF</a>) |
-        🌐 <b>Project page</b> (🔗 <a href="https://www.recursci.com/astrowm/">recursci.com/AstroWM</a>) |
-    </p>
-</div>
-
+<p align="center">
+    📄 <a href="https://arxiv.org/abs/2612.24370"><b>Paper</b></a> |
+    🌐 <a href="https://www.recursci.com/astrowm/"><b>Project Page</b></a>
+</p>
 <p align="center">
     <video src="./cache/examples/teaser_figure.mp4" width="100%" controls autoplay loop muted playsinline></video> <br />
     <a href="./cache/examples/teaser_figure.mp4"></a><br />
@@ -26,8 +23,9 @@ https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
 
 ## 🔥 Research Highlights
 
+https://github.com/user-attachments/assets/4bb78187-4001-464e-9f8c-9b1ab0a3ba57
+
 <p align="center">
-    <video src="./cache/examples/architecture.mp4" width="100%" controls autoplay loop muted playsinline></video> <br />
     <em>
     Figure 1: Architecture of AstroWM. [Center] The recursive update–predict loop updates the latent state from newly arriving observations and forecasts future evolution. [Left] Memory reconfiguration under two timescales. [Right] Dynamics regularization under two self-consistency principles.
     </em>
@@ -76,13 +74,10 @@ Everything you need to run AstroWM is in three guidelines:
 Please use the following reference if you find this project useful for your research:
 
 ```bibtex
-@misc{liu2026astrowm,
-  title         = {{AstroWM}: Recursive World Modeling for Astronomical Transient Forecasting},
-  author        = {Jingyi Liu and Ge-Peng Ji and Yulian Wu and Chong-Chong He and Salman Khan and Fahad Shahbaz Khan and Rao Muhammad Anwer},
-  year          = {2026},
-  eprint        = {2612.24370},
-  archivePrefix = {arXiv},
-  primaryClass  = {astro-ph.IM},
-  url           = {https://arxiv.org/abs/2612.24370}
+@article{liu2026astrowm,
+  title={AstroWM: Recursive World Modeling for Astronomical Transient Forecasting},
+  author={Jingyi Liu and Ge-Peng Ji and Yulian Wu and Chong-Chong He and Salman Khan and Fahad Shahbaz Khan and Rao Muhammad Anwer},
+  journal={arXiv preprint arXiv:2612.24370},
+  year={2026}
 }
 ```
