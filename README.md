@@ -1,26 +1,21 @@
-<h1 align="center">
+<img width="1650" height="520" alt="architecture" src="https://github.com/user-attachments/assets/e39fbea7-6207-48ac-83ac-d75928e8da79" /><h1 align="center">
     Astronomical World Modeling
 </h1>
 
 - Paper title: AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
+- Members: Jingyi Liu, [Ge-Peng Ji](https://scholar.google.com/citations?user=oaxKYKUAAAAJ&hl=en), Yulian Wu, Chong-Chong He, Salman Khan, Fahad Shahbaz Khan, Rao Muhammad Anwer
 - 📄 Paper link: https://arxiv.org/abs/2612.24370
 - 🌐 Project page: https://www.recursci.com/astrowm
-
-----
-
-## Watch our video
-
-https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
-
-
 
 ## Updates
 
 - *[Dec/2026]* We release the code, the data splits and the checkpoints of the paper.
 
-## 🔥 Research Highlights
+## Watch our video -- pressing the fast-forward on the universe
 
-https://github.com/user-attachments/assets/4bb78187-4001-464e-9f8c-9b1ab0a3ba57
+https://github.com/user-attachments/assets/45d6a67b-56b3-45c9-bdc8-e14e7eb52a3d
+
+## 🔥 Research highlights
 
 <p align="center">
     <em>
@@ -28,7 +23,7 @@ https://github.com/user-attachments/assets/4bb78187-4001-464e-9f8c-9b1ab0a3ba57
     </em>
 </p>
 
-Sustaining the update–predict loop relies on three key designs:
+Sustaining a recursive update–predict loop relies on three key designs:
 
 - 🔁 **Action conditioning for astronomy.** The loop is conditioned on elapsed time and observing configuration, so the model can be asked about any future time under any observing setup.
 - 🧠 **Memory reconfiguration.** A transient's history keeps growing, so we keep a bounded memory and reconfigure it whenever a new observation arrives. *Short-term buffering* keeps the recent records. *Long-term consolidation* preserves a summary of the past through a surprise-gated writing policy and a time-aware forgetting policy.
